@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Портфолио Ксении Корунец. Коммуникационный дизайн, брендинг и визуальные системы.">
+<title>Ксения Корунец — портфолио</title>
+<style>
+:root{color-scheme:light;--ink:#141414;--muted:#555;--line:#d6d6d6;--accent:#4b613d;--gutter:max(4%,calc((100% - 1700px)/2));--rail:clamp(190px,15%,240px);--label:clamp(.875rem,1.04vw,1.06rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.wrap{width:min(92%,1700px);margin:auto}
+header{display:grid;grid-template-columns:max-content minmax(0,1fr) var(--rail);align-items:start;gap:24px;padding-top:17px;font-size:var(--label)}
+.brand{font-weight:500;text-decoration:none}
+.header-home{display:flex;align-items:baseline;gap:clamp(10px,1.5vw,24px);flex-wrap:wrap}
+.header-home>a:last-child{display:none;text-decoration:none;text-underline-offset:.2em}
+.playground-view .header-home>a:last-child{display:inline}
+.playground-view .header-home>a:last-child:hover,.playground-view .header-home>a:last-child:focus-visible,
+.playground-view header a[href="#playground"]:hover{ text-decoration:underline }
+@media(max-width:700px){.header-home{gap:4px 10px}}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+header nav{justify-content:space-between;gap:8px}
+nav a{text-decoration:none}
+nav a:hover,.index a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1{font-size:inherit;font-weight:400;line-height:1.26}
+h1 small{display:block;font:inherit}
+.gallery{display:grid;grid-template-columns:clamp(100px,13vw,200px) minmax(0,1fr) var(--rail);gap:clamp(18px,3vw,48px);height:max(510px,calc(100svh - 155px));max-height:900px;padding:12px 0 0}
+.signature{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;justify-self:start;white-space:nowrap;line-height:.84;font-size:clamp(80px,min(11.4vw,20svh),190px);letter-spacing:-.052em;font-weight:400}
+.stage{position:relative;min-width:0}
+.cover{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:grid;grid-template-rows:auto minmax(0,1fr);gap:8px;text-decoration:none}
+.cover span,.cover b{white-space:nowrap;font-size:var(--label);font-weight:500;line-height:1.1}
+.cover b{position:absolute;pointer-events:none;top:0;left:4.7ch;opacity:0;transition:opacity .2s}
+.cover img{grid-row:2;display:block;width:100%;height:100%;object-fit:contain;filter:blur(clamp(8px,1.05vw,19px));opacity:.83;transform:rotate(var(--angle,0deg)) scale(.95);transition:filter .25s,opacity .25s,transform .25s}
+.cover.active,.cover:focus-visible{z-index:2}
+.cover.active img,.cover:focus-visible img{filter:none;opacity:1;transform:rotate(var(--angle,0deg))}
+.cover.active b,.cover:focus-visible b{opacity:1}
+.item{--x:1%;--y:17%;--w:27%;--h:53%;--angle:-4deg}
+.sado{--x:37%;--y:66%;--w:22%;--h:33%;--angle:4deg}
+.music{--x:29%;--y:2%;--w:24%;--h:26%;--angle:-6deg}
+.poster{--x:42%;--y:34%;--w:20%;--h:28%;--angle:4deg}
+.kerv{--x:66%;--y:57%;--w:22%;--h:34%;--angle:5deg}
+.rakurs{--x:75%;--y:11%;--w:25%;--h:42%;--angle:5deg}
+.index{align-self:stretch;padding-top:clamp(52px,12svh,135px);padding-bottom:clamp(24px,6svh,70px)}
+.index h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.contact h2{font-size:.875rem;font-weight:500}
+.index ul{height:100%;margin:0;padding:clamp(12px,3svh,34px) 0 0;list-style:none;border-top:1px solid currentColor;display:grid;grid-template-rows:repeat(6,1fr)}
+.index a{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;text-decoration:none;font-size:var(--label);line-height:1.25}
+.index a>span:last-child{grid-column:1;grid-row:1;font-weight:500}
+.index a>span:first-child{grid-column:2;grid-row:1}
+.index small,.index .number{display:block;font-size:inherit;font-weight:400}
+.index a.active .number{font-weight:600}
+.gallery-footer{display:grid;grid-template-columns:minmax(0,1fr) var(--rail);align-items:end;gap:30px;padding:8px 0 18px;font-size:var(--label);line-height:1.26}
+.gallery-footer nav{gap:10px}
+.gallery-footer nav a{text-decoration:underline}
+[hidden]{display:none!important}
+.about-button{border:0;background:none;color:inherit;font:inherit;padding:0;cursor:pointer}
+.about-button:hover{text-decoration:underline}
+.about-layer{position:fixed;inset:0;z-index:10;pointer-events:none;background:#ffffff62;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.about-panel{position:fixed;inset:0;z-index:11;pointer-events:none}
+.about-copy{position:absolute;left:var(--gutter);top:clamp(35px,5.4svh,64px);width:min(43ch,calc(100% - 32px));font-size:var(--label);font-weight:300;line-height:1.32}
+.about-copy h2{font-size:1em;font-weight:inherit;margin-bottom:10px}
+.about-copy p+p{margin-top:10px}
+.about-button[aria-expanded="true"]{font-style:italic}
+.about-tags{color:#999;position:absolute;inset:17% 23% 17% 34%;font-size:clamp(1rem,2vw,2rem);font-weight:300}
+.about-tags span{position:absolute;top:var(--y);left:var(--x);white-space:nowrap;animation:drift 7s ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
+.about-tags span::before{content:"*";margin-right:.34em}
+@keyframes drift{from{transform:translate(-5px,4px) rotate(-4deg)}to{transform:translate(15px,-15px) rotate(5deg)}}
+.about-contact{position:absolute;right:var(--gutter);bottom:clamp(18px,4svh,44px);font-size:var(--label)}
+.about-contact p{margin-bottom:5px}
+.about-contact nav{gap:12px}
+.about-contact a{text-decoration:underline;pointer-events:auto;display:inline-flex;align-items:center;gap:4px}
+.about-contact .paper-plane{position:absolute;right:calc(100% + 24px);top:50%;width:clamp(42px,5vw,76px);height:auto;color:#d5d5d5;translate:0 -50%;animation:plane-glide 3.2s ease-in-out infinite alternate}
+@keyframes plane-glide{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
+.about-peek .about-contact a{pointer-events:none}
+body.about-pinned .about-layer{pointer-events:auto;cursor:pointer}
+body.about-pinned .about-copy{pointer-events:auto}
+@media(min-width:701px){.home-view .gallery{container-type:size}.home-view .signature{font-size:min(13.9vw,23cqh,220px);max-height:100%;margin-left:.015em}}
+@media(max-width:700px){.about-tags{inset:42% 16px 21% 16px}.about-tags span{font-size:1rem}}
+header nav{position:relative;z-index:12}
+.cover.active img{transform:perspective(780px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translate(var(--shift-x,0px),var(--shift-y,0px)) rotate(var(--angle,0deg));transition-duration:.13s}
+header{position:relative}
+.case-view header h1,.case-view header>nav{visibility:hidden}
+.case-view .case-menu{display:block}
+.case-menu{display:none;position:absolute;right:0;top:17px;z-index:5;font-size:var(--label)}
+.case-menu summary{cursor:pointer;list-style:none;text-align:right}
+.case-menu summary::-webkit-details-marker{display:none}
+.case-menu nav{display:grid;gap:12px;background:white;padding:18px 0 18px 24px;text-align:right}
+.project-page{position:relative;padding-bottom:40px}
+.project-layout{display:flex;flex-direction:column}
+.project-info{font-size:clamp(1rem,2.1vw,1.3rem);line-height:1.35;width:min(82%,75ch);margin:clamp(72px,12vw,155px) 0 0}
+.project-info p+p{margin-top:12px}
+.project-info strong{font-weight:inherit}
+.project-media{display:contents}
+.project-media h2{position:absolute;left:50%;top:calc(-1 * var(--case-header) + 10px);transform:translateX(-50%);width:59%;margin:0;text-align:center;font-size:clamp(1.35rem,4.2vw,2.95rem);font-weight:400;line-height:1.04;letter-spacing:-.045em}
+.project-images{display:grid;gap:clamp(44px,9vw,135px);width:min(77%,1160px);margin:clamp(105px,29vw,320px) auto 0}
+.project-images img{display:block;width:100%;height:auto;max-height:88svh;object-fit:contain}
+.case-view .wrap{width:min(94%,1700px)}
+.playground{padding:10px 0 24px;scroll-margin-top:140px}
+.playground-view header a[href="#playground"]{font-style:italic}
+.playground h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.play-grid{position:relative;min-height:clamp(740px,68vw,1050px)}
+.play-grid figure{position:absolute;left:var(--x);top:var(--y);width:var(--w);margin:0;display:flex;flex-direction:column;gap:6px}
+.play-grid img{display:block;width:100%;height:clamp(92px,var(--image-height),210px);object-fit:contain;object-position:top left}
+.play-grid figure a{display:grid;gap:6px;text-decoration:none}
+.play-grid figure a:hover .play-caption,.play-grid figure a:focus-visible .play-caption{text-decoration:underline}
+.play-caption{font-size:var(--label);line-height:1.16}
+.play-caption em{display:block;margin-top:3px;font-weight:400}
+.play-grid figure a{
+  animation:work-drift var(--drift-duration,20s) ease-in-out infinite alternate;
+  animation-delay:var(--drift-delay,-6s);
+  transition:filter .38s ease;
+}
+.play-grid figure:focus-within{z-index:2}
+.play-grid:has(a:focus-visible) figure:not(:focus-within) a{filter:blur(20px)}
+.play-grid:has(a:focus-visible) figure a{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){
+  .play-grid figure:hover{z-index:2}
+  .play-grid:has(figure:hover) figure:not(:hover) a{filter:blur(20px)}
+  .play-grid:has(figure:hover) figure a{animation-play-state:paused}
+}
+@keyframes work-drift{from{transform:translateY(0)}to{transform:translateY(var(--drift-distance,140px))}}
+@media(max-width:700px){.play-grid figure a{--drift-distance:28px!important}}
+@media(prefers-reduced-motion:reduce){.play-grid figure a{animation:none}}
+@media(min-width:701px){
+  .playground-view header{position:sticky;top:0;z-index:4;pointer-events:none}
+  .playground-view header a,.playground-view header button{pointer-events:auto}
+  .play-contact{position:fixed;right:var(--gutter);bottom:18px;z-index:3;background:white;padding:5px 0 0 7px}
+}
+.play-contact{display:grid;justify-content:end;gap:4px;font-size:var(--label)}
+.play-contact nav{display:flex;flex-wrap:wrap;gap:6px 12px}
+.play-contact a{text-decoration:underline}
+.signature{font-size:clamp(90px,min(13.9vw,23.5svh),220px)}
+.cover img,.cover.active img,.cover:focus-visible img{
+  transform:perspective(840px)
+    translate(var(--field-x,0px),var(--field-y,0px))
+    rotateX(calc(var(--field-rx,0deg) + var(--tilt-x,0deg)))
+    rotateY(calc(var(--field-ry,0deg) + var(--tilt-y,0deg)))
+    rotate(var(--angle,0deg)) scale(var(--cover-scale,.95));
+  transition:filter .25s,opacity .25s,transform .15s ease-out;
+}
+.cover.active img,.cover:focus-visible img{--cover-scale:1}
+@media(min-width:701px){
+  html.home-view,html.home-view body{height:100%;overflow:hidden}
+  .home-view .wrap{height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr)}
+  .home-view #home{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+  .home-view .gallery{height:auto;max-height:none;min-height:0}
+  .home-view .index{padding-top:clamp(25px,9svh,110px);padding-bottom:clamp(6px,5svh,52px)}
+  .home-view .index a{padding:4px 0}
+}
+@media(max-width:1000px){
+  :root{--rail:175px;--gutter:22px}
+  .gallery{grid-template-columns:90px minmax(0,1fr) var(--rail);gap:18px}
+  .signature{font-size:clamp(4.5rem,12vw,7.3rem)}
+}
+@media(max-width:700px){
+  :root{--gutter:16px}
+  .wrap{width:calc(100% - 32px)}
+  header{grid-template-columns:1fr auto;gap:9px 16px}
+  header h1{grid-row:2;grid-column:1/-1}
+  header nav{gap:6px 12px;justify-content:flex-end}
+  .gallery{grid-template-columns:36px minmax(0,1fr);gap:12px;height:auto;padding:14px 0 18px}
+  .signature{font-size:3.4rem}
+  .stage{height:clamp(340px,100vw,455px)}
+  .cover b{display:none}
+  .cover img{filter:blur(6px)}
+  .index{grid-column:1/-1;padding:0}
+  .index ul{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:none;column-gap:13px}
+  .index a{height:100%;font-size:.88rem}
+  .gallery-footer{grid-template-columns:1fr auto;align-items:end;gap:12px}
+  .case-view header{display:block;min-height:44px}
+  .case-view header h1,.case-view header>nav{display:none}
+  .case-view .wrap{width:calc(100% - 24px)}
+  .project-info{width:94%;margin-top:95px}
+  .project-images{width:92%}
+  .play-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 18px;min-height:0;margin:20px 0 54px;overflow:visible}
+  .play-grid figure{position:static;width:auto}
+  .play-grid figure:nth-child(even){margin-top:28px}
+  .play-grid img{height:auto;max-height:200px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important;animation:none!important}.cover img,.cover.active img,.cover:focus-visible img{transform:rotate(var(--angle,0deg))}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header id="work">
+<div class="header-home"><a class="brand" href="#top">Ксения Корунец</a><a href="#work">Главная</a></div>
+<h1>Коммуникационный дизайнер<small>Брендинг и визуальные системы<br>3+ года опыта</small></h1>
+<nav aria-label="Навигация"><a href="#playground">Эксперименты</a><button type="button" class="about-button" aria-expanded="false" aria-controls="about-panel">Обо мне</button></nav>
+<details class="case-menu"><summary>Меню</summary><nav aria-label="Меню проекта"><a href="#work">Проекты</a><a href="#playground">Эксперименты</a>
+<a href="#item">ITEM × «Собака.ru»</a>
+<a href="#sado">SADO</a>
+<a href="#music">«Музыкальный момент»</a>
+<a href="#poster">КарандашФест 2026</a>
+<a href="#kerv">Журнал «КЁРВ»</a>
+<a href="#rakurs">RAKURS</a>
+<button class="about-button" type="button" aria-expanded="false" aria-controls="about-panel">Обо мне</button></nav></details>
+</header>
+<main>
+<div id="home">
+<section class="gallery" aria-labelledby="gallery-title">
+<div class="signature" aria-hidden="true">корунец.</div>
+<div class="stage" aria-label="Галерея проектов">
+<a class="cover item" href="#item" aria-label="ITEM × «Собака.ru»"><span>{01}</span><b>ITEM</b><img src="https://files.mediiia.ru/projectimages/2509/85e68b5e76474a3a86b7d9c04809d965/30136f52aac74af6b740e17c1a8fda12600x914.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+<a class="cover sado" href="#sado" aria-label="SADO"><span>{02}</span><b>SADO</b><img src="https://files.mediiia.ru/projectimages/964/6c490f8819b34335ac63b9d0f06441d1/c55299a4f4194af58f67837c93beb6fc_orig.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+<a class="cover music" href="#music" aria-label="Музыкальный момент"><span>{03}</span><b>Фестиваль</b><img src="https://files.mediiia.ru/projectimages/4604/1b72a49be59b486b9a957418388c2d21/55286a6b32a644a2b7fc0f7313ef8844_600x862.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+<a class="cover poster" href="#poster" aria-label="КарандашФест 2026"><span>{04}</span><b>КарандашФест</b><img src="https://files.mediiia.ru/projectimages/2184/f462b8d8e2cd4329a0c1bb9abbd852ee/cde85e0c58b74106837b6cb2c7125996600x774.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+<a class="cover kerv" href="#kerv" aria-label="Журнал КЁРВ"><span>{05}</span><b>КЁРВ</b><img src="https://files.mediiia.ru/projectimages/1996/7855e13bb03e482eb9edcd3d782fb52a/909644e8fb8349178a817145d0e9568e900x1305.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+<a class="cover rakurs" href="#rakurs" aria-label="RAKURS"><span>{06}</span><b>RAKURS</b><img src="https://files.mediiia.ru/projectimages/1941/6c28b064f8154abb89ec0e2984ee7dac/798f6591813d48f0bab86b5a5989e45e600x846.jpg" alt="" decoding="async" referrerpolicy="no-referrer"></a>
+</div>
+<div class="index">
+<h2 id="gallery-title">Избранные проекты</h2>
+<ul>
+<li><a href="#item"><span class="number">{01}</span><span>ITEM × «Собака.ru»<small>Айдентика fashion pop-up</small></span></a></li>
+<li><a href="#sado"><span class="number">{02}</span><span>SADO<small>Айдентика матча-чая</small></span></a></li>
+<li><a href="#music"><span class="number">{03}</span><span>«Музыкальный момент»<small>Айдентика фестиваля</small></span></a></li>
+<li><a href="#poster"><span class="number">{04}</span><span>КарандашФест 2026<small>Серия плакатов</small></span></a></li>
+<li><a href="#kerv"><span class="number">{05}</span><span>Журнал «КЁРВ»<small>Редакционный дизайн</small></span></a></li>
+<li><a href="#rakurs"><span class="number">{06}</span><span>RAKURS<small>Мобильное приложение</small></span></a></li>
+</ul>
+</div>
+</section>
+<div class="gallery-footer">
+<p>Москва<br>Айдентика, типографика<br>и редакционный дизайн</p>
+<div><p>На связи</p><nav aria-label="Связаться"><a href="https://www.instagram.com/ksusheeecka/">Instagram</a><a href="https://t.me/ksushecka">Telegram</a></nav></div>
+</div>
+</div>
+<article class="project-page" id="item" aria-labelledby="title-item" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p>Для pop-up магазина премиальных марок я собрала айдентику вокруг образа ателье. Портновская игла стала центральным графическим элементом, а типографика и палитра поддержали эту идею.</p><p><strong>6 носителей</strong> фирменного стиля, включая вывеску, пакеты, бирки, соцсети и плакаты.</p>
+</div>
+<div class="project-media"><h2 id="title-item" tabindex="-1">ITEM × «Собака.ru»</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/50774/3d132802c68b47a1bb69b505b4169737/d5ac5bb893094400ab5e933a0cd623641440x2160.jpg" alt="ITEM × «Собака.ru», изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/50792/87b0805e84e8433cbeb973b80acf616a/5cc2651ca730410f8f23f57a8c638e331440x2160.jpg" alt="ITEM × «Собака.ru», изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/50792/4e4219ba5d3f45b38f8f9d99dcd89981/065ee5a2d41145afa405ff97c2c5420e_orig.jpg" alt="ITEM × «Собака.ru», изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/2509/85e68b5e76474a3a86b7d9c04809d965/30136f52aac74af6b740e17c1a8fda12600x914.jpg" alt="ITEM × «Собака.ru», изображение 4" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<article class="project-page" id="sado" aria-labelledby="title-sado" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p>Айдентика бренда японского матча-чая. В основу графики, палитры и типографики легли мотивы чайной церемонии.</p><p><strong>5 носителей</strong>, включая пачку, этикетку, стаканы и соцсети.</p>
+</div>
+<div class="project-media"><h2 id="title-sado" tabindex="-1">SADO</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/14642/abc06f90164b4936814e690cf3cadc67/067ffaa1aaaa4b208f58673b67dbe7511800x1335.jpg" alt="SADO, изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/14642/b68b6132bde84944994cb5488533240e/2e9f601d4e6d4adabfc491ee493315041800x1335.jpg" alt="SADO, изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/14642/9bbf64f343bb4deb8fb6cd5f06449ed8/045c846255a048b7a0319cb59cb47e421800x1335.jpg" alt="SADO, изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/964/6c490f8819b34335ac63b9d0f06441d1/c55299a4f4194af58f67837c93beb6fc_orig.jpg" alt="SADO, изображение 4" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<article class="project-page" id="music" aria-labelledby="title-music" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p>Переосмыслила визуальный стиль детского фортепианного фестиваля. Из идеи «повесить ноты сушиться» выросли ключевой визуал, логотип, палитра и графика.</p><p><strong>8 носителей</strong>, включая афиши, дипломы, соцсети и сувениры.</p>
+</div>
+<div class="project-media"><h2 id="title-music" tabindex="-1">«Музыкальный момент»</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/58712/ce9cee42951740b0a5b78e27c1316034/b02a439746634bb3b361943f6ca12dfa_orig.jpg" alt="«Музыкальный момент», изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/58712/4a265b5eace24915a25732d242d85e31/6185d2fd03224a18b54381e3a2f085ed_orig.jpg" alt="«Музыкальный момент», изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/4604/1b72a49be59b486b9a957418388c2d21/55286a6b32a644a2b7fc0f7313ef8844_600x862.jpg" alt="«Музыкальный момент», изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<article class="project-page" id="poster" aria-labelledby="title-poster" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p><strong>4 плаката</strong> в фирменной палитре фестиваля. Геометрические персонажи объединяют серию, а типографика выделяет название, дату и программу.</p>
+</div>
+<div class="project-media"><h2 id="title-poster" tabindex="-1">КарандашФест 2026</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/42002/0eb3b6d7fc60439ba6baf4591733efd2/30cd7a6551ac42a49230a4057c39cc431800x2545.jpg" alt="КарандашФест 2026, изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/42002/32349a011ddc4f3bb680b0c5bfd2effc/2732ec8c47ec41efa89eee389714a5fc1800x2321.jpg" alt="КарандашФест 2026, изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/2184/f462b8d8e2cd4329a0c1bb9abbd852ee/cde85e0c58b74106837b6cb2c7125996600x774.jpg" alt="КарандашФест 2026, изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<article class="project-page" id="kerv" aria-labelledby="title-kerv" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p>Совместный проект с Варварой Мильготин. Проработала структуру журнала, модульную сетку, типографическую иерархию и ритм разворотов.</p><p><strong>48 полос</strong> в единой редакционной системе.</p>
+</div>
+<div class="project-media"><h2 id="title-kerv" tabindex="-1">Журнал «КЁРВ»</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/38083/7db86ba4ad184e1e87128f73fb889e89/092f18e49d7e44ac804e2b7e1558e0531800x1028.jpg" alt="Журнал «КЁРВ», изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/38081/a2807c3d48454ad78aaec7352955ce47/c0e7b0d7f3124df2a1042931891523941800x1184.jpg" alt="Журнал «КЁРВ», изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/37717/30f0ee4c29364b07a6725af9a39af57f/13279a8c52514b1aad81db36f86d93231800x913.jpg" alt="Журнал «КЁРВ», изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/37717/efb3253ec83a49fe972ad65ab14d35c1/1bcf5a80c507454392f08b0277cbf4771800x913.jpg" alt="Журнал «КЁРВ», изображение 4" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/1996/7855e13bb03e482eb9edcd3d782fb52a/909644e8fb8349178a817145d0e9568e900x1305.jpg" alt="Журнал «КЁРВ», изображение 5" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<article class="project-page" id="rakurs" aria-labelledby="title-rakurs" hidden>
+<div class="project-layout">
+<div class="project-info">
+<p>Спроектировала ключевые экраны приложения для нетворкинга в креативных индустриях: профиль с портфолио, ленту и поиск по специализациям.</p><p>На UX-тесте <strong>4 из 5 участников</strong> собрали профиль с портфолио за 3 минуты без подсказок.</p>
+</div>
+<div class="project-media"><h2 id="title-rakurs" tabindex="-1">RAKURS</h2>
+<div class="project-images"><img src="https://files.mediiia.ru/postimages/37259/c69ce4f2dc684e82935fc2a910515231/98693bb386f44a3ea114dca8f13301c8_orig.jpg" alt="RAKURS, изображение 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/37259/8bd75835362245abb365f95c3fb6bc2a/e2dcf5bb58694a368f3da1dfb98d663e_orig.jpg" alt="RAKURS, изображение 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/37259/a67d99304e5e4103ae2380c253f70d9e/269aaf8617fb4d2ba9e4020a5c86169f_orig.jpg" alt="RAKURS, изображение 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/projectimages/1941/6c28b064f8154abb89ec0e2984ee7dac/798f6591813d48f0bab86b5a5989e45e600x846.jpg" alt="RAKURS, изображение 4" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div>
+</div>
+</article>
+<section class="playground" id="playground" aria-labelledby="play-title" hidden>
+<h2 id="play-title" tabindex="-1">Эксперименты</h2>
+<div class="play-grid">
+<figure style="--x:1%;--y:6%;--w:12%;--image-height:14vw;--drift-distance:145px;--drift-duration:35s;--drift-delay:-8s"><a href="#exp-cherry"><span class="play-caption">Занавес. Вишнёвый сад<em>Документальная фотография</em></span><img src="https://files.mediiia.ru/projectimages/2477/094f931d761e429d990f3d588cec22db/baf2bf8c795948e38c4545e019546887600x916.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:24%;--y:22%;--w:12%;--image-height:14vw;--drift-distance:-135px;--drift-duration:24s;--drift-delay:-7s"><a href="#exp-posters"><span class="play-caption">Альтернативные киноплакаты<em>Плакат</em></span><img src="https://files.mediiia.ru/projectimages/2506/56d0190694f94d0ca891594426593b74/9c7b1370e319400fb8ae17e811114f6d600x857.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:81%;--y:8%;--w:13%;--image-height:15vw;--drift-distance:144px;--drift-duration:36s;--drift-delay:-13s"><a href="#exp-calendar"><span class="play-caption">Календарь. Алексей Бродович<em>Типографика</em></span><img src="https://files.mediiia.ru/projectimages/1739/ec9b97239c3e483cafd0d40a70fe72d6/95a729cf393f468d911353d0059c1775600x847.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:56%;--y:53%;--w:15%;--image-height:15vw;--drift-distance:134px;--drift-duration:30s;--drift-delay:-7s"><a href="#exp-hotel"><span class="play-caption">Путеводитель по отелю для созвездий<em>Графический дизайн</em></span><img src="https://files.mediiia.ru/projectimages/692/264a8d019ee24c4a8850459d6a257fc5/fb5d239fcb8941b3b2c49afc0d418f7d600x900.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:5%;--y:47%;--w:14%;--image-height:15vw;--drift-distance:123px;--drift-duration:32s;--drift-delay:-8s"><a href="#exp-fashion"><span class="play-caption">Коллекция для Московской недели моды<em>Мода · Арт-дирекшн</em></span><img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/df76fe255827465.6aaaf92576321.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:43%;--y:13%;--w:16%;--image-height:14vw;--drift-distance:-85px;--drift-duration:21s;--drift-delay:-5s"><a href="#exp-line"><span class="play-caption">LINE Fashion Collection<em>Мода · Брендинг</em></span><img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/854be2255827187.6aaaf730a57d9.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:27%;--y:58%;--w:14%;--image-height:14vw;--drift-distance:-120px;--drift-duration:27s;--drift-delay:-6s"><a href="#exp-rkib"><span class="play-caption">Айдентика РКИБ<em>Брендинг</em></span><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/a88625252638837.6a54e4076aba3.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:76%;--y:51%;--w:14%;--image-height:15vw;--drift-distance:132px;--drift-duration:34s;--drift-delay:-8s"><a href="#exp-soar"><span class="play-caption">Soar<em>Айдентика · Веб-дизайн</em></span><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/843bf6252637827.6a54e1bd93287.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+<figure style="--x:43%;--y:71%;--w:13%;--image-height:13vw;--drift-distance:-125px;--drift-duration:29s;--drift-delay:-6s"><a href="#exp-revizor"><span class="play-caption">Ревизор<em>Театральная афиша</em></span><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/c817ad252636245.6a54d83f8afab.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></figure>
+</div>
+<footer class="play-contact"><p>Написать мне…</p>
+<nav aria-label="Контакты"><a href="mailto:ksusheecka@yandex.ru">Почта</a><a href="https://www.instagram.com/ksusheeecka/">Instagram</a><a href="https://t.me/ksushecka">Telegram</a></nav>
+</footer>
+</section>
+<article class="project-page experiment-case" id="exp-cherry" aria-labelledby="title-exp-cherry" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Продолжила работу с выпускным курсом актёров Института кино НИУ ВШЭ и сняла подготовку к «Вишнёвому саду» по Чехову. Серия соединяет закулисье, премьеру, напутственные слова режиссёра и жизнь актёров вне сцены.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-cherry" tabindex="-1">Занавес. Вишнёвый сад</h2>
+<div class="project-images">
+<img src="https://files.mediiia.ru/projectimages/2477/094f931d761e429d990f3d588cec22db/baf2bf8c795948e38c4545e019546887600x916.jpg" alt="Занавес. Вишнёвый сад — материал проекта 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/49972/848e70b860114b138c9c4f0eddccc478/c50e0e84ef0945cb96e411d241d273962880x1920.jpg" alt="Занавес. Вишнёвый сад — материал проекта 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/50090/8bcf721ab1b24e5887522ec00872ab16/32c36cf72f6647ad8163d7fb8fef1ac02880x1920.jpg" alt="Занавес. Вишнёвый сад — материал проекта 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-posters" aria-labelledby="title-exp-posters" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Серия для FilmART Connect. Shared Frames. Для каждого фильма искала визуальную метафору, которая передаёт его настроение. Предметы и образы для плакатов фотографировала сама, используя материалы, которые нашла дома.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-posters" tabindex="-1">Альтернативные киноплакаты</h2>
+<div class="project-images">
+<img src="https://files.mediiia.ru/projectimages/2506/56d0190694f94d0ca891594426593b74/9c7b1370e319400fb8ae17e811114f6d600x857.jpg" alt="Альтернативные киноплакаты — материал проекта 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/50681/48825017ccd5478eb9bb8b6b66de769d/e80b37fe231e4ddf9552944418c1d55e1800x2572.jpg" alt="Альтернативные киноплакаты — материал проекта 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/50681/cd96761ab180456aad83953650370c76/6c104d7364cf4b6f9f0194426d225fee1800x2572.jpg" alt="Альтернативные киноплакаты — материал проекта 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-calendar" aria-labelledby="title-exp-calendar" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Календарь о жизни и работе графического дизайнера Алексея Бродовича. В основе проекта — исследование его подхода к оформлению Harper’s Bazaar.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-calendar" tabindex="-1">Календарь. Алексей Бродович</h2>
+<div class="project-images">
+<img src="https://files.mediiia.ru/projectimages/1739/ec9b97239c3e483cafd0d40a70fe72d6/95a729cf393f468d911353d0059c1775600x847.jpg" alt="Календарь. Алексей Бродович — материал проекта 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/31447/3e774dad14544803b827acc649993e7c/f87a128585244179925cbb53f3c951db1800x968.jpg" alt="Календарь. Алексей Бродович — материал проекта 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/31448/a7ee2ab32c30498aa76e5e589dcd9009/df198d6746cb4d94b48b832d352422d21800x1140.jpg" alt="Календарь. Алексей Бродович — материал проекта 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-hotel" aria-labelledby="title-exp-hotel" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Путеводитель по вымышленному отелю для созвездий. Издание знакомит гостей с историей и планировкой отеля и помогает найти его необычные места, от потайного бара до галактической библиотеки.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-hotel" tabindex="-1">Путеводитель по отелю для созвездий</h2>
+<div class="project-images">
+<img src="https://files.mediiia.ru/projectimages/692/264a8d019ee24c4a8850459d6a257fc5/fb5d239fcb8941b3b2c49afc0d418f7d600x900.jpg" alt="Путеводитель по отелю для созвездий — материал проекта 1" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/10137/d7c2d9f9275e4a8b9baa49776e5dd70e/696322b7b8ba4aafb56745232c3595481800x1260.jpg" alt="Путеводитель по отелю для созвездий — материал проекта 2" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://files.mediiia.ru/postimages/10189/10be76be5bdb41a190444938f7e7126b/455e280526e74c91b644cd694cb43ae61800x1260.jpg" alt="Путеводитель по отелю для созвездий — материал проекта 3" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-fashion" aria-labelledby="title-exp-fashion" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Проект мужской коллекции для индустриального показа в рамках Московской недели моды. В кейсе собраны материалы коллекции и её визуальной подачи.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-fashion" tabindex="-1">Коллекция для Московской недели моды</h2>
+<div class="project-images">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/289a67255827465.6aaaf925741f2.jpg" alt="Коллекция для Московской недели моды — обложка" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/df76fe255827465.6aaaf92576321.jpg" alt="Коллекция для Московской недели моды — материал проекта" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-line" aria-labelledby="title-exp-line" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Проект LINE объединяет работу с модной коллекцией и её визуальной айдентикой.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-line" tabindex="-1">LINE Fashion Collection</h2>
+<div class="project-images">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/d7fa6f255827187.6aaaf730a3da6.jpg" alt="LINE Fashion Collection — обложка" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/854be2255827187.6aaaf730a57d9.jpg" alt="LINE Fashion Collection — материал проекта" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-rkib" aria-labelledby="title-exp-rkib" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Для инфекционной больницы разработала яркий фирменный стиль с персонажами и игровой графикой. Задача — сделать визуальную среду дружелюбнее для детей и взрослых, которые проходят лечение.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-rkib" tabindex="-1">Айдентика РКИБ</h2>
+<div class="project-images">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/a88625252638837.6a54e4076aba3.jpg" alt="Айдентика РКИБ — обложка" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/1b028e252638837.6a54e40772010.png" alt="Айдентика РКИБ — материал проекта" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-soar" aria-labelledby="title-exp-soar" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Концепция визуальной идентичности Soar. Проект объединяет брендинг, графический дизайн и оформление сайта.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-soar" tabindex="-1">Soar</h2>
+<div class="project-images">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/843bf6252637827.6a54e1bd93287.jpg" alt="Soar — обложка" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/bf4dd9252637827.6a54e1bd957ad.jpg" alt="Soar — материал проекта" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+<article class="project-page experiment-case" id="exp-revizor" aria-labelledby="title-exp-revizor" hidden>
+<div class="project-layout">
+<div class="project-info"><p>Авторская афиша для спектакля «Ревизор» по пьесе Гоголя. В проекте проработала визуальную метафору, композицию и типографику театрального плаката.</p><p><a href="#playground">Все эксперименты</a></p></div>
+<div class="project-media"><h2 id="title-exp-revizor" tabindex="-1">Ревизор</h2>
+<div class="project-images">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/c817ad252636245.6a54d83f8afab.jpg" alt="Ревизор — обложка" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/2dd9ca252636245.6a54d83f8aadb.jpg" alt="Ревизор — материал проекта" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+</div></div></div>
+</article>
+</main>
+
+</div>
+<div class="about-layer" id="about-layer" hidden></div>
+<section class="about-panel" id="about-panel" aria-labelledby="about-title" hidden>
+<div class="about-copy"><h2 id="about-title" tabindex="-1">Обо мне</h2>
+<p>Я Ксения Корунец, коммуникационный дизайнер из Москвы. Занимаюсь брендингом, визуальными системами, типографикой и редакционным дизайном.</p>
+<p>Во фрилансе работала более чем с 90 клиентами. В «Михайлов и партнёры» сократила подготовку календаря с недели до 30 минут. В студии «Атмосфера» подготовила 7 брендбуков и 45 SMM-шаблонов. В «Логоспринт» передала в печать 50 макетов без возвратов.</p>
+</div>
+<div class="about-tags" aria-label="Направления">
+<span style="--x:12%;--y:12%">Айдентика</span>
+<span style="--x:62%;--y:28%;--delay:-2s">Печать</span>
+<span style="--x:28%;--y:46%;--delay:-4s">Арт-дирекшн</span>
+<span style="--x:5%;--y:72%;--delay:-1s">Типографика</span>
+<span style="--x:55%;--y:81%;--delay:-3s">Редакционный дизайн</span>
+</div>
+<div class="about-contact"><p>Написать мне…</p><nav aria-label="Связаться с Ксенией">
+<a href="mailto:ksusheecka@yandex.ru"><svg class="paper-plane" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M53.8 9.7c2.4-.9 4.1.5 3.5 3.2l-8 39.1c-.6 2.8-2.3 3.5-4.6 2.1L32.1 45l-6.1 5.9c-.8.8-2.1.5-2.1-.7l.9-12.8 22.9-20.7c1-.9-.1-1.3-1.4-.5L18.6 33.6 7 30c-2.5-.8-2.5-2.5.5-3.6L53.8 9.7Z"/></svg>Email</a>
+<a href="https://www.instagram.com/ksusheeecka/">Instagram</a>
+<a href="https://t.me/ksushecka">Telegram</a>
+</nav></div>
+</section>
+<script>
+  const home = document.getElementById('home');
+  const pages = [...document.querySelectorAll('.project-page, .playground')];
+  const caseMenu = document.querySelector('.case-menu');
+  const header = document.querySelector('header');
+  const stage = document.querySelector('.stage');
+  new ResizeObserver(() => header.parentElement.style.setProperty('--case-header', header.offsetHeight + 'px')).observe(header);
+  const projectLinks = [...document.querySelectorAll('.gallery a')];
+  const siteTitle = document.title;
+  let selectedProject;
+  let activePage;
+
+  function highlightProject(hash) {
+    projectLinks.forEach(link => link.classList.toggle('active', link.hash === hash));
+  }
+
+  function showPage() {
+    const page = pages.find(project => '#' + project.id === location.hash);
+    const previousPage = activePage;
+    activePage = page;
+    home.hidden = Boolean(page);
+    document.documentElement.classList.toggle('home-view', !page);
+    document.documentElement.classList.toggle('playground-view', page?.id === 'playground');
+    document.documentElement.classList.toggle('case-view', Boolean(page?.classList.contains('project-page')));
+    caseMenu.open = false;
+    resetField();
+    setAbout();
+    pages.forEach(project => { project.hidden = project !== page; });
+
+    if (page) {
+      if (page.classList.contains('project-page') && !page.classList.contains('experiment-case')) selectedProject = location.hash;
+      const heading = page.querySelector('h2');
+      document.title = heading.textContent + ' — Ксения Корунец';
+      const previousCard = page.id === 'playground' && previousPage?.classList.contains('experiment-case')
+        ? page.querySelector('a[href="#' + previousPage.id + '"]')
+        : null;
+      (previousCard || heading).focus({preventScroll:true});
+      window.scrollTo({top:0, behavior:'instant'});
+      return;
+    }
+
+    document.title = siteTitle;
+    highlightProject(selectedProject);
+    const anchor = document.getElementById(location.hash.slice(1));
+    if (location.hash === "#work") window.scrollTo({top:0, behavior:"instant"});
+    else if (anchor) anchor.scrollIntoView();
+    if (previousPage && (!location.hash || location.hash === '#work')) {
+      projectLinks.find(link => link.hash === selectedProject)?.focus({preventScroll:true});
+    }
+  }
+
+  projectLinks.forEach(link => {
+    link.addEventListener('pointerenter', () => highlightProject(link.hash));
+    link.addEventListener('pointerleave', () => highlightProject(selectedProject));
+    link.addEventListener('focus', () => highlightProject(link.hash));
+    link.addEventListener('blur', () => highlightProject(selectedProject));
+  });
+
+  const aboutButtons = [...document.querySelectorAll('.about-button')];
+  let aboutTrigger = aboutButtons[0];
+  const aboutPanel = document.getElementById('about-panel');
+  const aboutLayer = document.getElementById('about-layer');
+  let pinnedAbout = false;
+
+  function setAbout(mode) {
+    pinnedAbout = mode === 'pinned';
+    const open = Boolean(mode);
+    aboutButtons.forEach(button => button.setAttribute('aria-expanded', String(open)));
+    aboutPanel.hidden = !open;
+    aboutLayer.hidden = !open;
+    document.body.classList.toggle('about-peek', mode === 'peek');
+    document.body.classList.toggle('about-pinned', pinnedAbout);
+  }
+
+  aboutButtons.forEach(button => {
+    button.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && !pinnedAbout) {
+        aboutTrigger = button;
+        setAbout('peek');
+      }
+    });
+    button.addEventListener('pointerleave', () => {
+      if (!pinnedAbout) setAbout();
+    });
+    button.addEventListener('click', () => {
+      aboutTrigger = button;
+      setAbout(pinnedAbout ? undefined : 'pinned');
+      if (pinnedAbout) document.getElementById('about-title').focus();
+    });
+  });
+  function closeAbout() {
+    setAbout();
+    aboutTrigger.focus();
+  }
+  aboutLayer.addEventListener('click', closeAbout);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !aboutPanel.hidden) closeAbout();
+  });
+
+  const fieldProperties = ['--field-x', '--field-y', '--field-rx', '--field-ry'];
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function resetField() {
+    fieldProperties.forEach(property => stage.style.removeProperty(property));
+  }
+  window.addEventListener('pointermove', event => {
+    if (home.hidden || event.pointerType !== 'mouse' || reducedMotion.matches) return;
+    const x = event.clientX / innerWidth - .5;
+    const y = event.clientY / innerHeight - .5;
+    stage.style.setProperty('--field-x', (x * 56) + 'px');
+    stage.style.setProperty('--field-y', (y * 34) + 'px');
+    stage.style.setProperty('--field-rx', (-y * 23) + 'deg');
+    stage.style.setProperty('--field-ry', (x * 30) + 'deg');
+  }, {passive:true});
+  document.documentElement.addEventListener('pointerleave', resetField);
+
+  document.querySelectorAll('.cover').forEach(cover => {
+    cover.addEventListener('pointermove', event => {
+      if (event.pointerType !== 'mouse') return;
+      const bounds = cover.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - .5;
+      const y = (event.clientY - bounds.top) / bounds.height - .5;
+      cover.style.setProperty('--tilt-x', (-y * 25) + 'deg');
+      cover.style.setProperty('--tilt-y', (x * 29) + 'deg');
+      cover.style.setProperty('--shift-x', (x * 12) + 'px');
+      cover.style.setProperty('--shift-y', (y * 12) + 'px');
+    });
+    cover.addEventListener('pointerleave', () => {
+      ['--tilt-x', '--tilt-y', '--shift-x', '--shift-y'].forEach(property => cover.style.removeProperty(property));
+    });
+  });
+  window.addEventListener('hashchange', showPage);
+  showPage();
+</script>
+</body>
+</html>
